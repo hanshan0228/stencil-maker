@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="664" height="600" viewBox="0 0 664 600">
+  <rect width="664" height="600" rx="16" fill="#f8fafc"/>
+  <text x="26" y="30" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#0f172a">Halloween Stencils — Visual Contact Sheet (12 MIT SVGs)</text>
+  <g transform="translate(20,44)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M62 194 V136 C62 104 86 90 112 96 C132 100 144 114 156 114 L164 86 L174 104 L184 88 L188 118 C194 134 186 154 174 160 V194 H156 V154 C138 144 102 138 82 154 V194 Z" fill="#111827"/><path d="M64 132 C40 110 44 74 68 64" fill="none" stroke="#111827" stroke-width="10"/><circle cx="168" cy="122" r="4" fill="#ffffff"/><circle cx="180" cy="122" r="4" fill="#ffffff"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Black Cat Arch</text>
+  </g>
+  <g transform="translate(176,44)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M62 112 C62 64 88 40 120 40 C152 40 178 64 178 112 C178 138 164 152 154 162 V192 H86 V162 C76 152 62 138 62 112 Z" fill="#111827"/><circle cx="96" cy="112" r="16" fill="#ffffff"/><circle cx="144" cy="112" r="16" fill="#ffffff"/><polygon points="120,130 110,152 130,152" fill="#ffffff"/><path d="M100 172 V192 M114 172 V192 M126 172 V192 M140 172 V192" stroke="#ffffff" stroke-width="5"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Carving Skull</text>
+  </g>
+  <g transform="translate(332,44)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M68 104 H172 L162 120 C178 136 176 174 150 188 H90 C64 174 62 136 78 120 Z" fill="#111827"/><circle cx="96" cy="74" r="10" fill="#111827"/><circle cx="122" cy="58" r="14" fill="#111827"/><circle cx="148" cy="78" r="8" fill="#111827"/><path d="M84 188 L76 204 M156 188 L164 204" stroke="#111827" stroke-width="8"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Cauldron Brew</text>
+  </g>
+  <g transform="translate(488,44)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><polygon points="60,92 104,98 78,62" fill="#111827"/><polygon points="180,92 136,98 162,62" fill="#111827"/><polygon points="120,104 106,128 134,128" fill="#111827"/><path d="M44 144 C78 166 162 166 196 144 C180 188 148 200 120 200 C92 200 60 188 44 144 Z" fill="#111827"/><rect x="86" y="150" width="14" height="16" fill="#ffffff"/><rect x="140" y="150" width="14" height="16" fill="#ffffff"/><rect x="113" y="176" width="14" height="22" fill="#ffffff"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Classic Jack</text>
+  </g>
+  <g transform="translate(20,216)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(30.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(60.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(90.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(120.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(150.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(180.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(210.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(240.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(270.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(300.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><g transform="rotate(330.00 120 120)"><line x1="120" y1="120" x2="120" y2="30" stroke="#111827" stroke-width="3.2"/></g><polygon points="120.0,38.0 161.0,49.0 191.0,79.0 202.0,120.0 191.0,161.0 161.0,191.0 120.0,202.0 79.0,191.0 49.0,161.0 38.0,120.0 49.0,79.0 79.0,49.0" fill="none" stroke="#111827" stroke-width="3.2"/><polygon points="120.0,60.0 150.0,68.0 172.0,90.0 180.0,120.0 172.0,150.0 150.0,172.0 120.0,180.0 90.0,172.0 68.0,150.0 60.0,120.0 68.0,90.0 90.0,68.0" fill="none" stroke="#111827" stroke-width="3"/><polygon points="120.0,82.0 139.0,87.1 152.9,101.0 158.0,120.0 152.9,139.0 139.0,152.9 120.0,158.0 101.0,152.9 87.1,139.0 82.0,120.0 87.1,101.0 101.0,87.1" fill="none" stroke="#111827" stroke-width="2.8"/><circle cx="120" cy="120" r="10" fill="#111827"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Cobweb Mandala</text>
+  </g>
+  <g transform="translate(176,216)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><circle cx="120" cy="120" r="80" fill="none" stroke="#111827" stroke-width="5.5"/><path d="M74 112 C88 98 104 102 110 112 C116 102 132 98 146 112 C130 114 120 120 110 130 C100 120 90 114 74 112 Z" fill="#111827"/><path d="M124 146 C134 136 148 140 152 146 C156 140 170 136 180 146 C168 148 160 152 152 158 C144 152 136 148 124 146 Z" fill="#111827"/><path d="M58 158 H182" stroke="#111827" stroke-width="5.5"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Crescent Bats</text>
+  </g>
+  <g transform="translate(332,216)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M120 102 L112 84 L106 104 C74 88 46 76 22 96 C40 112 42 134 36 154 C56 138 78 140 92 156 C102 142 112 142 120 160 C128 142 138 142 148 156 C162 140 184 138 204 154 C198 134 200 112 218 96 C194 76 166 88 134 104 L128 84 Z" fill="#111827"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Flying Bat</text>
+  </g>
+  <g transform="translate(488,216)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><line x1="120" y1="24" x2="120" y2="96" stroke="#111827" stroke-width="4"/><circle cx="120" cy="128" r="24" fill="#111827"/><circle cx="120" cy="158" r="14" fill="#111827"/><path d="M100 120 L58 96 L44 122 M98 132 L52 132 L40 158 M102 144 L62 166 L56 192 M140 120 L182 96 L196 122 M142 132 L188 132 L200 158 M138 144 L178 166 L184 192" fill="none" stroke="#111827" stroke-width="6"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Hanging Spider</text>
+  </g>
+  <g transform="translate(20,388)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M68 196 V94 C68 58 92 42 120 42 C148 42 172 58 172 94 V196 Z M46 196 H194" fill="#111827" stroke="#111827" stroke-width="8"/><text x="120" y="128" text-anchor="middle" font-family="Impact, sans-serif" font-size="44" fill="#ffffff">R.I.P</text></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Haunted Tombstone</text>
+  </g>
+  <g transform="translate(176,388)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M114 54 C116 38 128 36 134 44 L126 68 H114 Z" fill="#111827"/><ellipse cx="78" cy="134" rx="34" ry="54" fill="#111827"/><ellipse cx="162" cy="134" rx="34" ry="54" fill="#111827"/><ellipse cx="120" cy="136" rx="38" ry="60" fill="#111827" stroke="#ffffff" stroke-width="7"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Pumpkin Whole</text>
+  </g>
+  <g transform="translate(332,388)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M70 198 V106 C70 62 94 40 120 40 C146 40 170 62 170 106 V198 L154 182 L136 198 L120 182 L104 198 L86 182 Z" fill="#111827"/><ellipse cx="102" cy="102" rx="9" ry="13" fill="#ffffff"/><ellipse cx="138" cy="102" rx="9" ry="13" fill="#ffffff"/><ellipse cx="120" cy="134" rx="11" ry="15" fill="#ffffff"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Spooky Ghost</text>
+  </g>
+  <g transform="translate(488,388)">
+    <rect x="6" y="6" width="144" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <g transform="translate(24,14) scale(0.45)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M34 176 Q120 198 206 176 Q170 156 156 146 L132 44 L92 112 L84 146 Q70 156 34 176 Z" fill="#111827"/><path d="M84 146 Q120 158 156 146" fill="none" stroke="#ffffff" stroke-width="8"/><polygon points="174,60 178,74 192,78 178,82 174,96 170,82 156,78 170,74" fill="#111827"/></g></g>
+    <text x="78" y="150" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#334155">Witch Hat</text>
+  </g>
+</svg>

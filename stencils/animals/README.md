@@ -4,6 +4,10 @@
 
 > **[Turn Your Own Pet Photo into a Bridged Cut-Ready Stencil →](https://pictostencil.com/pet-stencil-maker/)** · Or browse interactive previews on **[PicToStencil Gallery](https://pictostencil.com/gallery/animals/)**
 
+## Visual Preview Sheet
+
+![animals stencil contact sheet](../../assets/sheet-animals.svg)
+
 ## Included Templates (14 MIT-Licensed SVGs)
 
 | Design | Local SVG File | Online Customizer (mm / DXF / Tiled PDF) |

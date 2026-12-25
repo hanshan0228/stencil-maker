@@ -4,6 +4,10 @@
 
 > **[Convert Any Photo to an Auto-Mirrored Tattoo Stencil PDF →](https://pictostencil.com/tattoo-stencil-maker/)** · Or browse interactive previews on **[PicToStencil Gallery](https://pictostencil.com/gallery/tattoo/)**
 
+## Visual Preview Sheet
+
+![tattoo stencil contact sheet](../../assets/sheet-tattoo.svg)
+
 ## Included Templates (16 MIT-Licensed SVGs)
 
 | Design | Local SVG File | Online Customizer (mm / DXF / Tiled PDF) |

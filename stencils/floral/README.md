@@ -4,6 +4,10 @@
 
 > **[Create Custom Botanical Stencils from Any Photo →](https://pictostencil.com/cricut-stencil-maker/)** · Or browse interactive previews on **[PicToStencil Gallery](https://pictostencil.com/gallery/floral/)**
 
+## Visual Preview Sheet
+
+![floral stencil contact sheet](../../assets/sheet-floral.svg)
+
 ## Included Templates (14 MIT-Licensed SVGs)
 
 | Design | Local SVG File | Online Customizer (mm / DXF / Tiled PDF) |

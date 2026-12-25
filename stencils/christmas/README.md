@@ -4,6 +4,10 @@
 
 > **[Create Custom Christmas Stencils Online →](https://pictostencil.com/christmas-stencils/)** · Or browse interactive previews on **[PicToStencil Gallery](https://pictostencil.com/gallery/christmas/)**
 
+## Visual Preview Sheet
+
+![christmas stencil contact sheet](../../assets/sheet-christmas.svg)
+
 ## Included Templates (12 MIT-Licensed SVGs)
 
 | Design | Local SVG File | Online Customizer (mm / DXF / Tiled PDF) |

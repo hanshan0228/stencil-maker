@@ -4,6 +4,10 @@
 
 > **[Open the Laser Cutting DXF/SVG Stencil Maker →](https://pictostencil.com/laser-cutting-stencil-maker/)** · Or browse interactive previews on **[PicToStencil Gallery](https://pictostencil.com/gallery/geometric/)**
 
+## Visual Preview Sheet
+
+![geometric stencil contact sheet](../../assets/sheet-geometric.svg)
+
 ## Included Templates (16 MIT-Licensed SVGs)
 
 | Design | Local SVG File | Online Customizer (mm / DXF / Tiled PDF) |

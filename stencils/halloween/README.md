@@ -4,6 +4,10 @@
 
 > **[Turn Any Photo into a Pumpkin Carving Stencil →](https://pictostencil.com/pumpkin-stencil-maker/)** · Or browse interactive previews on **[PicToStencil Gallery](https://pictostencil.com/gallery/halloween/)**
 
+## Visual Preview Sheet
+
+![halloween stencil contact sheet](../../assets/sheet-halloween.svg)
+
 ## Included Templates (12 MIT-Licensed SVGs)
 
 | Design | Local SVG File | Online Customizer (mm / DXF / Tiled PDF) |

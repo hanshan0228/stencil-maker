@@ -13,11 +13,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 function parseArgs(argv) {
-  const args = { input: '', output: '', widthMm: 150, marks: false };
+  const args = { input: '', output: '', batchDir: '', widthMm: 150, marks: false };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--width-mm' || a === '-w') args.widthMm = Math.max(10, Number(argv[++i]) || 150);
     else if (a === '--out' || a === '-o') args.output = argv[++i] || '';
+    else if (a === '--batch' || a === '-b') args.batchDir = argv[++i] || '';
     else if (a === '--marks' || a === '-m') args.marks = true;
     else if (a === '--help' || a === '-h') return null;
     else if (!args.input) args.input = a;
@@ -202,16 +203,44 @@ export function svgToMillimeterDxf(svgText, widthMm = 150, includeMarks = false)
   return { dxf: lines.join('\n'), entityCount: shapes.length, widthMm, heightMm: +heightMm.toFixed(1) };
 }
 
+function walkSvgs(dir) {
+  const results = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) results.push(...walkSvgs(full));
+    else if (entry.isFile() && entry.name.toLowerCase().endsWith('.svg')) results.push(full);
+  }
+  return results.sort();
+}
+
 const isCli = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname);
 if (isCli) {
   const args = parseArgs(process.argv.slice(2));
-  if (!args || !args.input) {
-    console.log('Usage: node cli/svg-to-dxf.mjs <input.svg> [--width-mm 150] [--marks] [--out output.dxf]');
+  if (!args || (!args.input && !args.batchDir)) {
+    console.log('Usage:');
+    console.log('  Single: node cli/svg-to-dxf.mjs <input.svg> [--width-mm 150] [--marks] [--out output.dxf]');
+    console.log('  Batch:  node cli/svg-to-dxf.mjs --batch <svg-dir> --out <dxf-out-dir> [--width-mm 150] [--marks]');
     process.exit(args ? 1 : 0);
   }
-  const svgText = fs.readFileSync(args.input, 'utf8');
-  const { dxf, entityCount, widthMm, heightMm } = svgToMillimeterDxf(svgText, args.widthMm, args.marks);
-  const outPath = args.output || args.input.replace(/\.svg$/i, '') + `-${widthMm}mm.dxf`;
-  fs.writeFileSync(outPath, dxf, 'utf8');
-  console.log(`Exported ${outPath} (${widthMm} x ${heightMm} mm, ${entityCount} closed LWPOLYLINE contours, $INSUNITS=4 mm)`);
+  if (args.batchDir) {
+    const srcRoot = path.resolve(args.batchDir);
+    const outRoot = path.resolve(args.output || path.join(srcRoot, '..', 'dxf-export'));
+    const files = walkSvgs(srcRoot);
+    let totalEntities = 0;
+    for (const fp of files) {
+      const rel = path.relative(srcRoot, fp);
+      const dest = path.join(outRoot, rel.replace(/\.svg$/i, '.dxf'));
+      fs.mkdirSync(path.dirname(dest), { recursive: true });
+      const { dxf, entityCount } = svgToMillimeterDxf(fs.readFileSync(fp, 'utf8'), args.widthMm, args.marks);
+      fs.writeFileSync(dest, dxf, 'utf8');
+      totalEntities += entityCount;
+    }
+    console.log(`Batch exported ${files.length} DXF files (${args.widthMm} mm, $INSUNITS=4, ${totalEntities} closed contours) -> ${outRoot}`);
+  } else {
+    const svgText = fs.readFileSync(args.input, 'utf8');
+    const { dxf, entityCount, widthMm, heightMm } = svgToMillimeterDxf(svgText, args.widthMm, args.marks);
+    const outPath = args.output || args.input.replace(/\.svg$/i, '') + `-${widthMm}mm.dxf`;
+    fs.writeFileSync(outPath, dxf, 'utf8');
+    console.log(`Exported ${outPath} (${widthMm} x ${heightMm} mm, ${entityCount} closed LWPOLYLINE contours, $INSUNITS=4 mm)`);
+  }
 }

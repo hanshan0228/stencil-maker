@@ -4,6 +4,10 @@
 
 > **[Type Any Custom Word, Address, or Giant 24-Inch Multi-Page Banner →](https://pictostencil.com/letter-stencil-maker/)** · Or browse interactive previews on **[PicToStencil Gallery](https://pictostencil.com/gallery/lettering/)**
 
+## Visual Preview Sheet
+
+![lettering stencil contact sheet](../../assets/sheet-lettering.svg)
+
 ## Included Templates (36 MIT-Licensed SVGs)
 
 | Design | Local SVG File | Online Customizer (mm / DXF / Tiled PDF) |
