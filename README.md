@@ -1,7 +1,8 @@
 # Stencil Maker — Free Cut-Ready SVG, LightBurn DXF & 120+ Templates
 
 [![Online Stencil Maker](https://img.shields.io/badge/Online%20Stencil%20Maker-PicToStencil.com-1f516c.svg)](https://pictostencil.com/)
-[![Free Templates](https://img.shields.io/badge/Templates-120%2B%20Cut--Ready%20SVGs-0f172a.svg)](CATALOG.md)
+[![Download ZIP Release](https://img.shields.io/badge/Download-v1.0.0%20Full%20ZIP%20Pack-0f172a.svg)](https://github.com/hanshan0228/stencil-maker/releases/tag/v1.0.0)
+[![Free Templates](https://img.shields.io/badge/Templates-120%2B%20Cut--Ready%20SVGs-1f516c.svg)](CATALOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb.svg)](LICENSE)
 
 **Open-source stencil toolkit & 120+ cut-ready stencil templates** built for **Cricut Design Space, Silhouette Studio, LightBurn / xTool laser cutters, multi-layer spray painting, and wireless thermal tattoo printers (Phomemo M08F / Spirit transfer paper)**.
@@ -78,15 +79,25 @@ Open these 3 verified files directly in **Cricut Design Space**, **LightBurn**, 
 
 All 120 SVG templates in `stencils/` are **MIT-licensed** (free for personal crafts, Etsy sellers, laser workshops, and tattoo studios). Browse the complete file-by-file directory in **[CATALOG.md](CATALOG.md)**.
 
-| Category | Folder | Count | Online Interactive Editor |
+| Category | Folder & Index | Count | Online Interactive Editor |
 | :--- | :--- | :---: | :--- |
-| **Fine-Line Tattoo Transfers** | `stencils/tattoo/` | 16 SVGs | [Customize Online](https://pictostencil.com/gallery/tattoo/) |
-| **Animals & Wildlife** | `stencils/animals/` | 14 SVGs | [Customize Online](https://pictostencil.com/gallery/animals/) |
-| **Botanical & Floral** | `stencils/floral/` | 14 SVGs | [Customize Online](https://pictostencil.com/gallery/floral/) |
-| **Sacred Geometry & Mandalas** | `stencils/geometric/` | 16 SVGs | [Customize Online](https://pictostencil.com/gallery/geometric/) |
-| **Bridged Alphabet A–Z & 0–9** | `stencils/lettering/` | 36 SVGs | [Customize Online](https://pictostencil.com/gallery/lettering/) |
-| **Halloween & Pumpkin Carving** | `stencils/halloween/` | 12 SVGs | [Customize Online](https://pictostencil.com/gallery/halloween/) |
-| **Christmas & Winter Snow** | `stencils/christmas/` | 12 SVGs | [Customize Online](https://pictostencil.com/gallery/christmas/) |
+| **Fine-Line Tattoo Transfers** | [`stencils/tattoo/`](stencils/tattoo/README.md) | 16 SVGs | [Customize Online](https://pictostencil.com/gallery/tattoo/) |
+| **Animals & Wildlife** | [`stencils/animals/`](stencils/animals/README.md) | 14 SVGs | [Customize Online](https://pictostencil.com/gallery/animals/) |
+| **Botanical & Floral** | [`stencils/floral/`](stencils/floral/README.md) | 14 SVGs | [Customize Online](https://pictostencil.com/gallery/floral/) |
+| **Sacred Geometry & Mandalas** | [`stencils/geometric/`](stencils/geometric/README.md) | 16 SVGs | [Customize Online](https://pictostencil.com/gallery/geometric/) |
+| **Bridged Alphabet A–Z & 0–9** | [`stencils/lettering/`](stencils/lettering/README.md) | 36 SVGs | [Customize Online](https://pictostencil.com/gallery/lettering/) |
+| **Halloween & Pumpkin Carving** | [`stencils/halloween/`](stencils/halloween/README.md) | 12 SVGs | [Customize Online](https://pictostencil.com/gallery/halloween/) |
+| **Christmas & Winter Snow** | [`stencils/christmas/`](stencils/christmas/README.md) | 12 SVGs | [Customize Online](https://pictostencil.com/gallery/christmas/) |
+
+> Prefer a single offline bundle? **[Download v1.0.0 Full Stencil Pack ZIP (120 SVGs + 3 Verified DXF/SVG Samples)](https://github.com/hanshan0228/stencil-maker/releases/tag/v1.0.0)**
+
+---
+
+## Engineering & Troubleshooting Guides
+
+- **[How to Convert ChatGPT, Midjourney & Gemini Images into Cut-Ready Cricut SVG & LightBurn DXF](docs/chatgpt-image-to-cricut-svg.md)**
+- **[Fixing LightBurn & AutoCAD DXF Scaling Issues (`$INSUNITS = 4` Millimeters)](docs/lightburn-dxf-mm-scaling.md)**
+- **[Multi-Layer Spray Paint Stencils: Using 4-Corner `+` Registration Marks](docs/3-layer-spray-stencil-registration-marks.md)**
 
 ---
 
