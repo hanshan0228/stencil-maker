@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PicToStencil Cut-Ready Sample SVG | 150mm x 150mm | 10 Closed Vector Contours | 0 Floating Islands -->
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="150mm" viewBox="0 0 240 240">
+  <title>PicToStencil Sample — Geometric Wolf Cut-Ready SVG (150mm)</title>
+  <g id="stencil-cut-paths" stroke-linecap="round" stroke-linejoin="round">
+    <polygon id="contour-1" points="120,38 152,80 186,48 180,126 150,186 120,206 90,186 60,126 54,48 88,80" fill="none" stroke="#111827" stroke-width="4.2" />
+    <polygon id="contour-2" points="120,38 152,80 120,104 88,80" fill="none" stroke="#111827" stroke-width="2.6" />
+    <polygon id="contour-3" points="60,126 88,80 120,104 94,148" fill="none" stroke="#111827" stroke-width="2.6" />
+    <polygon id="contour-4" points="180,126 152,80 120,104 146,148" fill="none" stroke="#111827" stroke-width="2.6" />
+    <polygon id="contour-5" points="120,104 146,148 120,174 94,148" fill="none" stroke="#111827" stroke-width="2.6" />
+    <polygon id="contour-6" points="94,148 120,174 90,186" fill="none" stroke="#111827" stroke-width="2.6" />
+    <polygon id="contour-7" points="146,148 120,174 150,186" fill="none" stroke="#111827" stroke-width="2.6" />
+    <polygon id="contour-8" points="86,112 108,118 96,128" fill="#111827" stroke="none" />
+    <polygon id="contour-9" points="154,112 132,118 144,128" fill="#111827" stroke="none" />
+    <polygon id="contour-10" points="110,162 130,162 120,176" fill="#111827" stroke="none" />
+  </g>
+</svg>
