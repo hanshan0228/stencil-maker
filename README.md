@@ -38,8 +38,8 @@ Full file-by-file directory: **[`CATALOG.md`](CATALOG.md)**
 
 ## Offline Tools Included (Zero Install & Zero Dependencies)
 
-### 1. Offline DXF & SVG Preflight Checker (No Node.js Required)
-Download and double-click **[`tools/dxf-preflight-checker.html`](tools/dxf-preflight-checker.html)** in any browser to inspect `.dxf` or `.svg` files locally before cutting:
+### 1. Offline & Online DXF / SVG Preflight Checker (No Node.js Required)
+Download and double-click **[`tools/dxf-preflight-checker.html`](tools/dxf-preflight-checker.html)** locally — or use the **[zero-upload browser version online](https://pictostencil.com/dxf-svg-preflight-checker/)** — to inspect `.dxf` or `.svg` files before cutting:
 - Verifies `$INSUNITS = 4` (millimeters) so LightBurn / AutoCAD never imports a 150 mm stencil at 150 inches
 - Counts closed vs. open `LWPOLYLINE` cut contours and highlights open paths in red
 - Detects `REGISTRATION_MARKS` alignment layers and embedded raster `<image>` tags
